@@ -13,7 +13,7 @@ catalog:
   "@ls-lint/ls-lint": 2.3.1
   "@standard-schema/spec": 1.1.0
   "@types/node": 22.19.19
-  "@typescript/native-preview": 7.0.0-dev.20260329.1
+  "@typescript/native-preview": 7.0.0-dev.20260527.2
   astro: 6.2.1
   astro-og: 0.3.2
   knip: 6.11.0
