@@ -16,7 +16,7 @@ catalog:
   "@typescript/native-preview": 7.0.0-dev.20260329.1
   astro: 6.2.1
   astro-og: 0.3.2
-  knip: 6.11.0
+  knip: 6.14.2
   oxc-parser: 0.129.0
   pkg-pr-new: 0.0.70
   publint: 0.3.21
