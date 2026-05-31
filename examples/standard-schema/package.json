@@ -13,7 +13,7 @@
     "@types/node": "^22.19.19",
     "arktype": "^2.2.0",
     "typescript": "^6.0.3",
-    "valibot": "^1.4.0",
+    "valibot": "^1.4.1",
     "zod": "^4.4.3"
   },
   "engines": {
