@@ -14,7 +14,7 @@ catalog:
   "@standard-schema/spec": 1.1.0
   "@types/node": 22.19.19
   "@typescript/native-preview": 7.0.0-dev.20260329.1
-  astro: 6.2.1
+  astro: 6.4.4
   astro-og: 0.3.2
   knip: 6.11.0
   oxc-parser: 0.129.0
